@@ -1,0 +1,1 @@
+1. Export health data from the Apple Health app on iPhone. The large export_cda.xml file is split for parsing. This script extracts All of the heart rate data and saves it to a CSV file for easier analysis. [complete_heartrate_extract](https://github.com/tangopasserica/curly-fortnight/blob/44073b47ce9c1af03f8a86b78604130e780d38f3/complete_heartrate_extract_V7.py)
